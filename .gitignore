@@ -1,0 +1,22 @@
+# Data (download separately from Kaggle)
+data/
+*.csv
+
+# Models
+*.pkl
+*.joblib
+mlruns/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
